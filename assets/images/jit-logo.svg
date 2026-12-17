@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Jyothy Institute of Technology Crest">
+  <defs>
+    <linearGradient id="jitShield" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2d5c"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="jitGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <path d="M60 8 L104 24 V60 C104 86 84 104 60 112 C36 104 16 86 16 60 V24 Z" fill="url(#jitShield)" stroke="url(#jitGold)" stroke-width="4"/>
+  <path d="M60 18 L94 31 V59 C94 79 78 94 60 101 C42 94 26 79 26 59 V31 Z" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+  <path d="M36 46 C44 43 52 44 60 49 C68 44 76 43 84 46 V72 C76 69 68 70 60 75 C52 70 44 69 36 72 Z" fill="#ffffff" opacity="0.95"/>
+  <line x1="60" y1="49" x2="60" y2="75" stroke="#0f2d5c" stroke-width="2.5"/>
+  <circle cx="60" cy="34" r="6" fill="url(#jitGold)"/>
+  <text x="60" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#fbbf24" letter-spacing="1.5">JIT</text>
+</svg>
